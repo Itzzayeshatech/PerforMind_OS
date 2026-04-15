@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "name": "Alex Rivera",
+    "role": "Senior Frontend Engineer",
+    "department": "Product",
+    "tasks": 88,
+    "prs": 92,
+    "attendance": 98,
+    "trend": [75, 78, 82, 85, 88, 92, 90],
+    "avatar": "/avatars/alex.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Sarah Chen",
+    "role": "Backend Architect",
+    "department": "Platform",
+    "tasks": 95,
+    "prs": 85,
+    "attendance": 96,
+    "trend": [90, 92, 94, 93, 95, 96, 95],
+    "avatar": "/avatars/sarah.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Jordan Smith",
+    "role": "Fullstack Developer",
+    "department": "Growth",
+    "tasks": 45,
+    "prs": 30,
+    "attendance": 82,
+    "trend": [80, 75, 70, 65, 55, 50, 45],
+    "avatar": "/avatars/jordan.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Leila Mahmoud",
+    "role": "DevOps Engineer",
+    "department": "Platform",
+    "tasks": 78,
+    "prs": 65,
+    "attendance": 94,
+    "trend": [70, 72, 75, 78, 80, 82, 78],
+    "avatar": "/avatars/leila.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Marcus Thorne",
+    "role": "Product Manager",
+    "department": "Product",
+    "tasks": 92,
+    "prs": 10,
+    "attendance": 100,
+    "trend": [85, 88, 90, 89, 91, 92, 92],
+    "avatar": "/avatars/marcus.jpg"
+  }
+]
